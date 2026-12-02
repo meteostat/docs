@@ -1,5 +1,10 @@
 # Website
 
+> [!IMPORTANT]
+> The docs have moved to [meteostat.net/docs](https://meteostat.net/docs) and are maintained in
+> [meteostat/webapp](https://github.com/meteostat/webapp/tree/main/docs). `npm run build` turns every page of
+> dev.meteostat.net into a redirect (see `scripts/redirects.mjs`).
+
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
 ## Installation
